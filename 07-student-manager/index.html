@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Manager</title>
+</head>
+<body>
+
+<h1>Open Console to See Student Data</h1>
+
+<script>
+
+// Array of student objects
+let students = [
+    {
+        name: "Zain",
+        marks: [80, 85, 90]
+    },
+    {
+        name: "Ali",
+        marks: [70, 75, 80]
+    },
+    {
+        name: "Sara",
+        marks: [90, 92, 95]
+    }
+];
+
+// Loop through students
+students.forEach(student => {
+    let total = 0;
+
+    // Calculate total marks
+    student.marks.forEach(mark => {
+        total += mark;
+    });
+
+    // Calculate average
+    let average = total / student.marks.length;
+
+    console.log(student.name + " Average:", average);
+});
+
+</script>
+
+</body>
+</html>
